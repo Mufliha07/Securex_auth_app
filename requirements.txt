@@ -3,3 +3,5 @@ uvicorn
 jinja2
 passlib
 python-multipart
+pyotp
+qrcode[pil]
